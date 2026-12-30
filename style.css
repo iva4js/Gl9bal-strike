@@ -1,0 +1,14 @@
+*{margin:0;padding:0;box-sizing:border-box;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;overflow:hidden;background:#17222c;color:#fff;font:14px system-ui,sans-serif;touch-action:none;overscroll-behavior:none}
+#game{position:fixed;inset:0;width:100%;height:100%;display:block}
+[hidden]{display:none!important}
+#look,#move{position:fixed;top:0;bottom:0;touch-action:none}
+#move{left:0;width:45%}#look{right:0;width:55%}
+#stick{position:fixed;left:calc(28px + env(safe-area-inset-left));bottom:28px;width:120px;height:120px;border-radius:50%;border:2px solid #fff8;background:#0003;pointer-events:none}
+#knob{position:absolute;left:33px;top:33px;width:50px;height:50px;border-radius:50%;background:#fffb}
+#jump{position:fixed;right:calc(36px + env(safe-area-inset-right));bottom:44px;width:84px;height:84px;border-radius:50%;border:2px solid #ffb23e;background:#0006;color:#fff;font-weight:700;touch-action:none}
+#full{position:fixed;top:10px;right:calc(12px + env(safe-area-inset-right));width:44px;height:44px;border:0;border-radius:6px;background:#0006;color:#fff;font-size:22px}
+#cross{position:fixed;left:50%;top:50%;width:6px;height:6px;margin:-3px;border-radius:50%;background:#fff;pointer-events:none}
+#info{position:fixed;top:8px;left:calc(10px + env(safe-area-inset-left));text-shadow:0 1px 2px #000;pointer-events:none}
+#loading{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;background:#17222c;padding:16px;text-align:center}
+#bar{width:min(360px,80vw);accent-color:#ffb23e}

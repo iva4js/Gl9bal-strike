@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Global:strike</title>
+<link rel="stylesheet" href="css/style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+</head>
+<body>
+<canvas id="game"></canvas>
+<div id="hud" hidden>
+  <div id="look"></div><div id="move"></div>
+  <div id="stick"><div id="knob"></div></div>
+  <i id="cross"></i>
+  <button id="jump">Стрибок</button>
+  <button id="full">⛶</button>
+  <output id="info"></output>
+</div>
+<div id="loading"><h1>Global:strike</h1><progress id="bar" max="1" value="0"></progress><p id="status">Завантаження…</p></div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
